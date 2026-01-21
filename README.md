@@ -166,4 +166,3 @@ Prometheus-style metrics export
 👤 Author
 Vansh Sharma
 B.Tech Computer Science
-Aspiring Backend / Systems Engineer
