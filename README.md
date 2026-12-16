@@ -1,3 +1,11 @@
+<div align="center">
+<img src="https://raw.githubusercontent.com/vanshhshh/vanshhshh/main/assets/java-multithreaded-http-server.svg" width="70%" alt="HTTP Server"/>
+</div>
+
+![Conceptual architecture](docs/portfolio-architecture.svg)
+
+*Request lifecycle and bounded concurrency.*
+
 # Java Multithreaded HTTP Server
 
 A **multithreaded HTTP server built completely from scratch in Java**, using low-level socket programming and core concurrency primitives.  
